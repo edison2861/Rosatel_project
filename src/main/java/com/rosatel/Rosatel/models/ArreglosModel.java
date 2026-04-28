@@ -1,6 +1,6 @@
 package com.rosatel.Rosatel.models;
 import jakarta.persistence.*;
-
+//nuevo
 
 @Entity
 @Table(name="clientes")
@@ -24,7 +24,7 @@ public class ArreglosModel {
     public void setNombre_prod(String nombre_prod) {
         this.nombre_prod = nombre_prod;
     }
-    
+
     public Integer getPrecio() {
         return precio;
     }
