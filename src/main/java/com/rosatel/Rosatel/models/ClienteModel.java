@@ -13,25 +13,35 @@ public class ClienteModel {
     @Column(name = "usuario_id", unique = true, nullable = false)
     private Long usuarioId;
 
+    @Column(nullable = false, length = 50 )
     private String nombre;
+
+    @Column(nullable = false, length = 50 )
     private String apellido;
+
+    @Column(nullable = false, length = 20 )
     private String telefono;
+
+    @Column(nullable = false, length = 100 )
     private String direccion;
 
+    @Column(nullable = false, length = 100 )
+    private String email;
+
     
-    public void setid (Long id){
+    public void setId (Long id){
         this.id =id;
     }
 
-    public Long getid (){
+    public Long getId (){
         return id;
     }
    
-    public void setnombre (String nombre){
+    public void setNombre (String nombre){
         this.nombre = nombre;
     }
 
-    public String getnombre (){
+    public String getNombre (){
         return nombre;
     }
     
@@ -59,4 +69,11 @@ public class ClienteModel {
         this.direccion = direccion;
     }
 
+    public String getEmail() {
+            return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
 }
